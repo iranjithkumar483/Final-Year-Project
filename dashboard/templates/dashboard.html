@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AgroMind Dashboard</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef5f2;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            padding: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+        .card:hover {
+            background: #dff0ea;
+        }
+        .logout {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Welcome to AgroMind Dashboard</h1>
+
+<div class="logout">
+    <a href="/auth/logout">Logout</a>
+</div>
+
+<div class="grid">
+    <a href="/crop-disease/" class="card">🌱 Crop Disease Detection</a>
+    <a href="#" class="card">🤖 AI Assistant</a>
+    <a href="#" class="card">🌦 Weather Prediction</a>
+    <a href="#" class="card">💰 Market Prices</a>
+    <a href="#" class="card">🧪 Fertilizer Recommendation</a>
+    <a href="#" class="card">📅 Crop Calendar</a>
+    <a href="#" class="card">🏛 Government Schemes</a>
+</div>
+
+</body>
+</html>
